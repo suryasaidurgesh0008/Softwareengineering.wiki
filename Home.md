@@ -1,4 +1,7 @@
 
+![Class diagram for Online Air Line Reservation System](https://user-images.githubusercontent.com/113224250/191418030-73b6e81d-c882-4fed-b27f-18581a16ddc9.png)
+![Online voting Class](https://user-images.githubusercontent.com/113224250/191418056-5beb9dd3-5a4e-4173-ab2e-ca798c8aba4c.png)
+
 ![ATM System](https://user-images.githubusercontent.com/113224250/191184473-7db24293-d0c1-4007-805d-b80aadbfc988.png)
 ![Online Air Luine Reservation System](https://user-images.githubusercontent.com/113224250/191184517-f0ed45e7-283f-4194-8994-590940cc42bf.png)
 ![Online Voting System](https://user-images.githubusercontent.com/113224250/190973058-c30632df-9664-4721-b259-1a15153190c5.png)
