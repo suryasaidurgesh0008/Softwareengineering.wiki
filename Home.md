@@ -13,7 +13,9 @@
 ![Activity diagram for online shopping system](https://user-images.githubusercontent.com/113224250/191430313-5ef27a3b-c988-41b7-8933-267827eb35c1.png)
 ![Ativity diagram for online train reservation system](https://user-images.githubusercontent.com/113224250/191426660-38ac1334-3283-4328-840e-2c9da7ff0742.png)
 ![Activity diagram for Hospital managment system](https://user-images.githubusercontent.com/113224250/191445831-1ee2b1b5-b984-445a-8c04-5d6f41c387f7.png)
-![Palindrome Using raptor](https://user-images.githubusercontent.com/113224250/191459987-9513aa8d-4d21-4258-9781-ee8fa3be2887.png)
+![Palindrome in Raptor](https://user-images.githubusercontent.com/113224250/191462947-451e11a7-612f-4315-b5d2-792036efeaf4.png)
+
+
 
 
 
