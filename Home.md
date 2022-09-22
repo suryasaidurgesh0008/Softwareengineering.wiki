@@ -15,7 +15,7 @@
 ![Activity diagram for online shopping system](https://user-images.githubusercontent.com/113224250/191430313-5ef27a3b-c988-41b7-8933-267827eb35c1.png)
 ![Ativity diagram for online train reservation system](https://user-images.githubusercontent.com/113224250/191426660-38ac1334-3283-4328-840e-2c9da7ff0742.png)
 ![Activity diagram for Hospital managment system](https://user-images.githubusercontent.com/113224250/191445831-1ee2b1b5-b984-445a-8c04-5d6f41c387f7.png)
-![plaindrome modify](https://user-images.githubusercontent.com/113224250/191664267-1d2fc808-8ae5-45b6-8c7f-c1e16165ecc0.png)
+![palindrome modifier usin tools](https://user-images.githubusercontent.com/113224250/191700276-c56b6013-4af3-40f8-9a13-bdf09088d7e2.png)
 ![Largest number using raptor tools](https://user-images.githubusercontent.com/113224250/191694638-beb78e77-050b-4c70-9e79-ced91c3c984b.png)
 ![swaping the characters using raptor](https://user-images.githubusercontent.com/113224250/191666196-77e4712b-a466-428d-9309-d245858f9f28.png)
 ![Length of the string using raptor tool](https://user-images.githubusercontent.com/113224250/191692607-35e8685d-dcfc-4d9c-958a-d81dccb3cc38.png)
