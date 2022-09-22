@@ -21,7 +21,7 @@
 ![Length of the string using raptor tool](https://user-images.githubusercontent.com/113224250/191692607-35e8685d-dcfc-4d9c-958a-d81dccb3cc38.png)
 ![quioent and reminder using raptor tool](https://user-images.githubusercontent.com/113224250/191699036-cccd1787-ecb8-4c76-a222-1ee38c59520a.png)
 ![fib using raptor](https://user-images.githubusercontent.com/113224250/191702278-0e259233-0463-4b2a-af96-0caa3db5409f.png)
-
+![prime or not ](https://user-images.githubusercontent.com/113224250/191706041-783cca33-1e9b-4d7e-89a4-e3bbcb129e9b.png)
 ![Complexity of graph using raptor tools](https://user-images.githubusercontent.com/113224250/191704262-5f9b21d5-24ad-4a71-99ad-669f981af1a2.png)
 
 
