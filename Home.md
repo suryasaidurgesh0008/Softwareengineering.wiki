@@ -20,6 +20,7 @@
 ![swaping the characters using raptor](https://user-images.githubusercontent.com/113224250/191666196-77e4712b-a466-428d-9309-d245858f9f28.png)
 ![Length of the string using raptor tool](https://user-images.githubusercontent.com/113224250/191692607-35e8685d-dcfc-4d9c-958a-d81dccb3cc38.png)
 ![quioent and reminder using raptor tool](https://user-images.githubusercontent.com/113224250/191699036-cccd1787-ecb8-4c76-a222-1ee38c59520a.png)
+![fib using raptor](https://user-images.githubusercontent.com/113224250/191702278-0e259233-0463-4b2a-af96-0caa3db5409f.png)
 ![Complixity of gaph using raptor](https://user-images.githubusercontent.com/113224250/191667920-1a70aa53-8fc3-404c-a2a3-ab44e4e0c1cb.png)
 
 
