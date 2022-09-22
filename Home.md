@@ -8,6 +8,7 @@
 ![Online Air Luine Reservation System](https://user-images.githubusercontent.com/113224250/191421025-baca6c81-13f7-4fdc-99ed-267cbe2d035f.png)
 ![Class diagram for Online Air Line Reservation System](https://user-images.githubusercontent.com/113224250/191421051-cd9d107c-0e56-4a29-b891-dd6dbe5c6988.png)
 ![Online voting Class](https://user-images.githubusercontent.com/113224250/191421082-540e4f0b-c2a9-4cf7-af9f-c0cbbc05e59e.png)
+![Class diagram for Liberary Managment sysem](https://user-images.githubusercontent.com/113224250/191656709-24982068-7488-4f72-b9a8-631186f68fd5.png)
 ![Activity diagram for Online Voting system](https://user-images.githubusercontent.com/113224250/191421111-83d548e4-3b10-45cb-849a-b84d175c88bb.png)
 ![Activity diagram of the Liberary managment](https://user-images.githubusercontent.com/113224250/191424007-a60bac3c-b932-4f04-8e4f-77d8d0da82f6.png)
 ![Activity diagram for online shopping system](https://user-images.githubusercontent.com/113224250/191430313-5ef27a3b-c988-41b7-8933-267827eb35c1.png)
